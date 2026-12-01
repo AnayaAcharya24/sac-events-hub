@@ -20,17 +20,14 @@ export function useMq(query: string) {
 const hue = (s: string) => [...s].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) % 360, 7);
 
 /** Round avatar shared by account and community pages. */
-export function Avatar({ name, size = 36, self, src, ring = "none", pad = 0 }: { name: string; size?: number; self?: boolean; src?: string | null | undefined; /** Story ring around the picture. */ ring?: "none" | "seen" | "unseen"; /** Gap in px between ring and picture. */ pad?: number }) {
+export function Avatar({ name, size = 36, self, src }: { name: string; size?: number; self?: boolean; src?: string | null | undefined }) {
   const me = useMyProfile();
   const isMe = self ?? (name === "you" || name === "You");
   const photo = src ?? (isMe ? me.photo : avatarFor(name));
   const bg = isMe ? me.hue : hue(name);
   const letter = isMe ? me.initial : name[0]?.toUpperCase();
   return (
-    <span
-      className={cn("grid shrink-0 place-items-center rounded-full", ring === "unseen" && "ring-2 ring-primary", ring === "seen" && "ring-2 ring-ink-muted")}
-      style={{ width: size, height: size, padding: ring === "none" ? 0 : pad }}
-    >
+    <span className="grid shrink-0 place-items-center" style={{ width: size, height: size }}>
       <span
         className="grid h-full w-full place-items-center overflow-hidden rounded-full font-bold text-white"
         style={{ background: `oklch(0.5 0.14 ${bg})`, fontSize: Math.max(11, size * 0.34) }}
