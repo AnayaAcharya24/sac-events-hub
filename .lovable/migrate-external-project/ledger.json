@@ -1,0 +1,86 @@
+[
+  {
+    "capability": "code",
+    "source": "github AnayaAcharya24/sac-events-unite (TanStack Start, same stack)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schema",
+    "source": "none (no database in source)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "static demo data in src/lib/data.ts, explore-data.ts",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "auth identities",
+    "source": "none (login page is UI only, no accounts)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "authorization",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "bundled images in src/assets; profile photo kept in the visitor's browser",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Fonts only",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "public endpoints, callbacks, webhooks, schedules",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "secrets",
+    "source": "none required",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "source published at sac-events-unite.lovable.app",
+    "outcome": "user decision",
+    "status": "pending",
+    "next_action": "user publishes this project when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "",
+    "outcome": "build OK, routing tests pass, 16 pages opened in a browser without errors",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "profile page /u/$handle",
+    "source": "source referenced files removed by its last commit (Explore feed)",
+    "outcome": "repaired: story viewer, in-session posts store, avatar ring; Explore links removed",
+    "status": "verified",
+    "next_action": "user confirms whether posts/stories should be saved permanently"
+  }
+]

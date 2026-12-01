@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Imported from github.com/AnayaAcharya24/sac-events-unite; the app has no backend, and visitor state (saved events, profile edits, follows) lives in localStorage behind `src/lib/*` stores. Why: keeps the UI unchanged if a backend replaces them later.
+- Posts, reels and stories created on `/u/$handle` live in memory only (`src/lib/my-content.ts`). Why: their media are data URLs, too large for localStorage.
+- There is no `/explore` route; do not link to it. Why: the Explore feed was removed upstream.
