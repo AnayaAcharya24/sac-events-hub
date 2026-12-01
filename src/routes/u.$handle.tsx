@@ -18,5 +18,5 @@ export const Route = createFileRoute("/u/$handle")({
 });
 
 function BlankProfile() {
-  return <div className="min-h-[100svh] bg-background" />;
+  return <div className="fixed inset-0 bg-white" />;
 }
